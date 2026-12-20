@@ -19,12 +19,19 @@ A template gives you a finished website to start from: pick one, put in your own
 ## Contents
 
 - [Business and landing pages](#business-and-landing-pages)
+- [Shops](#shops)
 - [Contributing](#contributing)
 
 ## Business and landing pages
 
 - [Bramblecut](https://github.com/dreamr-design/bramblecut-solidstart) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
 - [Brasswick](https://github.com/dreamr-design/brasswick-solidstart) - A specialty coffee roaster.
+- [Merrow](https://github.com/dreamr-design/merrow-solidstart) - A luxury real estate brokerage: listings, services, fees.
+
+## Shops
+
+- [Anther](https://github.com/dreamr-design/anther-solidstart) - An editorial flower studio: weekly subscriptions, events, and workshops.
+- [Sublevel](https://github.com/dreamr-design/sublevel-solidstart) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
